@@ -1,0 +1,26 @@
+{
+  "name": "baas",
+  "version": "1.0.0",
+  "kind": "project",
+  "entry": "README.md",
+  "description": "Backend-as-a-service like Supabase, Appwrite or PocketBase: a Postgres database with an auto-generated REST API, Row Level Security, authentication (email, magic link, OAuth), file storage with access rules, realtime subscriptions, edge functions, client SDKs and an admin studio. Spec-driven, with skeleton and questionnaire",
+  "image": "assets/icon.png",
+  "layers": [
+    "backend",
+    "frontend",
+    "api",
+    "data",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "Angular or Next.js",
+    "Node.js",
+    "PostgreSQL",
+    "S3-compatible storage",
+    "Deno or Node (functions)"
+  ],
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)",
+  "reference": "Patterns studied in supabase/supabase, PostgREST, appwrite/appwrite, pocketbase/pocketbase, the PostgreSQL Row Level Security docs, logical replication (wal2json / pgoutput) and OAuth 2.1 / OIDC specs (no code copied)"
+}
